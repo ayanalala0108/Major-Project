@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Crowd Monitor</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-blue-300 min-h-screen flex flex-col items-center justify-center">
+
+  <h1 class="text-3xl font-bold text-blue-700 mb-6">🎥 Smart Crowd Monitoring System</h1>
+
+  <form id="uploadForm" class="w-full max-w-6xl bg-white shadow-xl rounded-2xl p-8 w-[800px]" enctype="multipart/form-data">
+    <p class="mb-4 text-lg font-semibold">Upload 3 Zone Videos</p>
+
+    <div class="mb-4">
+      <label class="font-medium">Zone 1 Video</label>
+      <input type="file" name="zone1" accept="video/*" class="block w-full mt-2 mb-2" required>
+      <input type="number" name="limit1" placeholder="Max people limit" class="w-full border p-2 rounded" required>
+    </div>
+
+    <div class="mb-4">
+      <label class="font-medium">Zone 2 Video</label>
+      <input type="file" name="zone2" accept="video/*" class="block w-full mt-2 mb-2" required>
+      <input type="number" name="limit2" placeholder="Max people limit" class="w-full border p-2 rounded" required>
+    </div>
+
+    <div class="mb-4">
+      <label class="font-medium">Zone 3 Video</label>
+      <input type="file" name="zone3" accept="video/*" class="block w-full mt-2 mb-2" required>
+      <input type="number" name="limit3" placeholder="Max people limit" class="w-full border p-2 rounded" required>
+    </div>
+
+    <button class="bg-blue-600 text-white py-2 px-6 rounded hover:bg-blue-700">Upload & Analyze</button>
+  </form>
+
+  <div id="results" class="w-full max-w-6xl hidden w-[700px] mt-10">
+    <h2 class="text-2xl font-bold mb-4">📊 Zone Crowd Report</h2>
+    <table class="w-full bg-white shadow-lg rounded-xl border text-center">
+      <thead class="bg-blue-500 text-white">
+        <tr>
+          <th class="p-3">Zone</th>
+          <th class="p-3">Detected</th>
+          <th class="p-3">Max Limit</th>
+          <th class="p-3">Status</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+
+    <canvas id="chart" class="mt-8"></canvas>
+  </div>
+
+  <script src="js/upload.js"></script>
+</body>
+</html>

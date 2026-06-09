@@ -1,0 +1,70 @@
+/* General Page Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: rgba(51, 140, 219, 0.557);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 400px;
+  background: #fff;
+  padding: 30px;
+  margin: 100px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 12px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+input[type="text"], input[type="email"], input[type="password"], input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  width: 100%;
+  background-color: #2f89fc;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #256ddf;
+}
+
+p {
+  text-align: center;
+  margin-top: 10px;
+}
+
+a {
+  color: #2f89fc;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.message {
+  text-align: center;
+  color: green;
+  font-weight: 600;
+}
+.error {
+  text-align: center;
+  color: red;
+  font-weight: 600;
+}

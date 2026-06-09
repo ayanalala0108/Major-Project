@@ -1,0 +1,140 @@
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2f89fc;
+  color: white;
+  padding: 15px 40px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+.header nav .btn {
+  background: white;
+  color: #2f89fc;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-left: 10px;
+  text-decoration: none;
+}
+
+.header nav .btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1400&q=60");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero-content h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  width: 70%;
+  margin: 0 auto 25px auto;
+  line-height: 1.6;
+}
+
+.main-btn {
+  background: #2f89fc;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+}
+.main-btn:hover {
+  background: #256ddf;
+}
+
+/* About Section */
+.about {
+  padding: 60px 40px;
+  background: #fff;
+  text-align: center;
+}
+
+.about h2 {
+  color: #2f89fc;
+  margin-bottom: 15px;
+}
+
+/* Steps Section */
+.steps {
+  background: #f5f6fa;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.step-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.step {
+  background: white;
+  border-radius: 12px;
+  width: 250px;
+  padding: 20px;
+  margin: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.step span {
+  font-size: 30px;
+}
+
+.step h3 {
+  color: #2f89fc;
+  margin-top: 10px;
+}
+
+/* Advantages */
+.advantages {
+  padding: 60px 40px;
+  background: #fff;
+  text-align: center;
+}
+
+.advantages h2 {
+  color: #2f89fc;
+  margin-bottom: 20px;
+}
+
+.advantages ul {
+  list-style: none;
+  padding: 0;
+}
+
+.advantages li {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+/* Footer */
+footer {
+  background: #2f89fc;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
